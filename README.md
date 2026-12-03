@@ -4,4 +4,4 @@
 
 Tiny Python companion. Join make.fun: https://make.fun/r/fntpv568 (code fntpv568)
 
-Second pass, 3 Dec 2026: one line added so the build shows its revision.
+Third pass, 3 Dec 2026: trimmed the wording once more and re-checked the entry against the public examples.
